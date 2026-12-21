@@ -15,11 +15,11 @@ Currently I'm working on [modos](https://github.com/lmeller-git/modos), a modula
 - [kasino](https://github.com/lmeller-git/kasino): framework for sharded lock-free queues
 - [shardedRwLock](https://github.com/lmeller-git/shardedRwLock): sharded read-write lock built on kasino
 - [lf-slots](https://github.com/lmeller-git/lf-slots): lock-free indexpools
+- [echeneis](https://github.com/lmeller-git/echeneis): experimental model checker for obstruction free code
 
 **Compilers and tools**
 - [mini_compiler](https://github.com/lmeller-git/mini_compiler): compiler for a small language to x86-64, with an [LSP server](https://github.com/lmeller-git/mini_compiler_lsp) and [Tree-sitter grammar](https://github.com/lmeller-git/mini_compiler_treesitter)
 - [ast-sqlite-fuzzer](https://github.com/lmeller-git/ast-sqlite-fuzzer): structure-aware SQL fuzzer for SQLite
-- [echeneis](https://github.com/lmeller-git/echeneis): model checker for obstruction free code
 
 **Other**
 - [Ramis](https://github.com/lmeller-git/Ramis): concurrent tree search with Python bindings
