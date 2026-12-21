@@ -4,9 +4,11 @@ I am a student in Computational Biology and Bioinformatics at ETH Zurich, and al
 
 ## Cool projects I've built or am building
 
-**Systems and concurrency**
+**OS and systems**
 - [tinyOS](https://github.com/lmeller-git/tinyOS): preemptive x86-64 kernel in Rust with its own userland (shell, terminal emulator, standard library)
 - [modos](https://github.com/lmeller-git/modos): modular kernel, x86_64 today, embedded target underway
+
+**Concurrency**
 - [nblf-queue](https://github.com/lmeller-git/nblf-queue): lock-free MPMC queue, on par with crossbeam's `ArrayQueue` in SPSC/MPSC workloads
 - [mpmc-resize](https://github.com/lmeller-git/mpmc-resize): makes bounded lock-free collections resizable, with derived relaxation bounds
 - [kasino](https://github.com/lmeller-git/kasino): framework for sharded lock-free queues
