@@ -6,38 +6,10 @@ Currently I'm working on [modos](https://github.com/lmeller-git/modos), a modula
 
 ## Cool projects I've built or am building
 
-**OS and systems**
-- [tinyOS](https://github.com/lmeller-git/tinyOS): preemptive x86-64 kernel in Rust with its own userland ([shell and terminal emulator](https://github.com/lmeller-git/tinyterm), [utilities](https://github.com/lmeller-git/tinyosprograms) and [standard library](https://github.com/lmeller-git/libtinyos))
+**[See my portfolio](https://lmeller-git.github.io)** for what these projects do and how they work.
 
-**Concurrency**
-- [nblf-queue](https://github.com/lmeller-git/nblf-queue): lock-free MPMC queue, on par with crossbeam's `ArrayQueue` in SPSC/MPSC workloads
-- [mpmc-resize](https://github.com/lmeller-git/mpmc-resize): makes bounded lock-free collections resizable, with derived relaxation bounds
-- [kasino](https://github.com/lmeller-git/kasino): framework for sharded lock-free queues
-- [shardedRwLock](https://github.com/lmeller-git/shardedRwLock): sharded read-write lock built on kasino
-- [lf-slots](https://github.com/lmeller-git/lf-slots): lock-free indexpools
-- [echeneis](https://github.com/lmeller-git/echeneis): experimental model checker for obstruction free code
-
-**Compilers and tools**
-- [mini_compiler](https://github.com/lmeller-git/mini_compiler): compiler for a small language to x86-64, with an [LSP server](https://github.com/lmeller-git/mini_compiler_lsp) and [Tree-sitter grammar](https://github.com/lmeller-git/mini_compiler_treesitter)
-- [ast-sqlite-fuzzer](https://github.com/lmeller-git/ast-sqlite-fuzzer): structure-aware SQL fuzzer for SQLite
-
-**Other**
-- [Ramis](https://github.com/lmeller-git/Ramis): concurrent tree search with Python bindings
-
-**Open Source**
-- [rust-clippy PR #17189](https://github.com/rust-lang/rust-clippy/pull/17189): `disallowed_modules` lint *(under review)*
-
-<!--
-**lmeller-git/lmeller-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Operating systems:** [modos](https://github.com/lmeller-git/modos), [tinyOS](https://github.com/lmeller-git/tinyOS) ([libtinyos](https://github.com/lmeller-git/libtinyos), [tinyTerm](https://github.com/lmeller-git/tinyTerm), [tinyosprograms](https://github.com/lmeller-git/tinyosprograms))
+- **Concurrency:** [nblf-queue](https://github.com/lmeller-git/nblf-queue), [mpmc-resize](https://github.com/lmeller-git/mpmc-resize), [kasino](https://github.com/lmeller-git/kasino), [shardedRwLock](https://github.com/lmeller-git/shardedRwLock), [lf-slots](https://github.com/lmeller-git/lf-slots), [Ramis](https://github.com/lmeller-git/Ramis)
+- **Languages:** [mini_compiler](https://github.com/lmeller-git/mini_compiler) ([LSP](https://github.com/lmeller-git/mini_compiler_lsp), [Tree-sitter](https://github.com/lmeller-git/mini_compiler_treesitter))
+- **Testing:** [echeneis](https://github.com/lmeller-git/echeneis), [ast-sqlite-fuzzer](https://github.com/lmeller-git/ast-sqlite-fuzzer)
+- **Open source:** [`disallowed_modules` lint for Clippy](https://github.com/rust-lang/rust-clippy/pull/17189) (under review)
