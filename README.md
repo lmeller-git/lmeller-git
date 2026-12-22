@@ -1,6 +1,6 @@
 # Hi, I'm Louis
 
-I'm studying Computational Biology and Bioinformatics at ETH Zurich, and along the way I developed a particular interest in low-level systems programming. I love understanding how systems work all the way down to the smallest primitives, and I apply this curiosity in projects like OS kernels, compilers and concurrency primitives.
+I'm studying Computational Biology and Bioinformatics at ETH Zurich, and along the way I developed a particular interest in low-level systems programming.
 
 Currently I'm working on [modos](https://github.com/lmeller-git/modos), a modular kernel aiming to support multiple targets and personalities.
 
